@@ -1,0 +1,121 @@
+.tehano-sidebar {
+
+	.tehano-target {
+		margin: 0;
+
+		dt {
+			color: #757575;
+			font-size: 11px;
+			font-weight: 500;
+			text-transform: uppercase;
+		}
+
+		dd {
+			margin: 0 0 4px;
+		}
+	}
+
+	.tehano-target__label {
+		font-size: 14px;
+		font-weight: 600;
+	}
+
+	.tehano-target__id code {
+		font-size: 12px;
+		word-break: break-all;
+	}
+
+	.tehano-note-form {
+		display: grid;
+		gap: 12px;
+	}
+
+	.tehano-note-form__actions,
+	.tehano-note__actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+
+	.tehano-note-group__heading {
+		font-size: 13px;
+		margin: 0 0 8px;
+	}
+
+	.tehano-count {
+		color: #757575;
+		font-weight: 400;
+	}
+
+	.tehano-notes {
+		list-style: none;
+		margin: 0 0 16px;
+		padding: 0;
+	}
+
+	.tehano-note {
+		border: 1px solid #ddd;
+		border-radius: 2px;
+		margin-bottom: 12px;
+		padding: 12px;
+
+		// Marked by border, not a grey fill: accent-coloured buttons need a
+		// white background for AA contrast in the Default admin scheme.
+		&.is-resolved {
+			border-left: 4px solid #007017;
+		}
+	}
+
+	.tehano-note__header {
+		align-items: flex-start;
+		display: flex;
+		gap: 8px;
+		justify-content: space-between;
+	}
+
+	.tehano-note__title {
+		font-size: 13px;
+		font-weight: 600;
+		margin: 0;
+		// Panel headings in the editor are uppercase; note titles are content.
+		text-transform: none;
+		overflow-wrap: anywhere;
+	}
+
+	.tehano-note__body {
+		margin: 8px 0;
+		overflow-wrap: anywhere;
+		white-space: pre-wrap;
+	}
+
+	.tehano-note__meta {
+		color: #757575;
+		font-size: 12px;
+		margin: 0 0 4px;
+	}
+
+	.tehano-status {
+		border: 1px solid currentcolor;
+		border-radius: 2px;
+		flex-shrink: 0;
+		font-size: 11px;
+		font-weight: 600;
+		padding: 0 6px;
+		white-space: nowrap;
+	}
+
+	// Text and icon carry the meaning; colour is reinforcement only.
+	.tehano-status--open {
+		color: #8a4b00;
+	}
+
+	.tehano-status--resolved {
+		color: #007017;
+	}
+
+	.tehano-loading {
+		align-items: center;
+		display: flex;
+		gap: 4px;
+	}
+}

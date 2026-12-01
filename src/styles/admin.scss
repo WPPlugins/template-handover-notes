@@ -1,0 +1,98 @@
+.tehano-admin {
+	max-width: 1200px;
+
+	.tehano-summary {
+		display: flex;
+		gap: 24px;
+		margin: 16px 0;
+	}
+
+	.tehano-summary__count {
+		font-size: 24px;
+		font-weight: 600;
+	}
+
+	.tehano-filters {
+		align-items: flex-end;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 16px;
+		margin-bottom: 16px;
+
+		> * {
+			min-width: 200px;
+		}
+	}
+
+	// No striping: link-style buttons in the admin accent colour (#007cba in
+	// the Default scheme) fall below 4.5:1 on the grey stripe.
+	.tehano-table tbody tr + tr td {
+		border-top: 1px solid #dcdcde;
+	}
+
+	.tehano-table td {
+		overflow-wrap: anywhere;
+		vertical-align: top;
+	}
+
+	.tehano-body {
+		margin: 4px 0 0;
+		white-space: pre-wrap;
+	}
+
+	.tehano-muted {
+		color: #646970;
+	}
+
+	// Own line; break only at the `//` separator or between characters when
+	// the column is too narrow. Dark text keeps AA contrast on striped rows.
+	.tehano-target-id {
+		color: #3c434a;
+		display: inline-block;
+		font-size: 12px;
+		margin-top: 2px;
+		overflow-wrap: anywhere;
+	}
+
+	.tehano-unavailable {
+		color: #8a2424;
+		font-weight: 600;
+	}
+
+	.tehano-row-actions {
+		display: flex;
+		flex-direction: column;
+		gap: 4px;
+		align-items: flex-start;
+	}
+
+	.tehano-status {
+		border: 1px solid currentcolor;
+		border-radius: 2px;
+		font-size: 12px;
+		font-weight: 600;
+		padding: 0 6px;
+		white-space: nowrap;
+	}
+
+	.tehano-status--open {
+		color: #8a4b00;
+	}
+
+	.tehano-status--resolved {
+		color: #007017;
+	}
+
+	.tehano-loading {
+		align-items: center;
+		display: flex;
+		gap: 4px;
+	}
+
+	.tehano-pagination {
+		align-items: center;
+		display: flex;
+		gap: 12px;
+		margin-top: 16px;
+	}
+}
